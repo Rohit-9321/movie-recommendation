@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: movie-recommendation-web
+    env: python
+    branch: main
+    plan: starter
+    start_command: "streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true"
+    env_vars:
+      - key: MONGO_URI
+        fromDatabase: false
+        value: "mongodb+srv://<USER>:<ENCODED_PASSWORD>@cluster0.rpt9maw.mongodb.net/?retryWrites=true&w=majority"
+      - key: MONGO_DB
+        fromDatabase: false
+        value: "movie_recommendation"
+
+  - type: worker
+    name: movie-simulator-worker
+    env: python
+    branch: main
+    plan: starter
+    start_command: "python -m stream.stream_simulator --pause 3"
+    env_vars:
+      - key: MONGO_URI
+        fromDatabase: false
+        value: "mongodb+srv://<USER>:<ENCODED_PASSWORD>@cluster0.rpt9maw.mongodb.net/?retryWrites=true&w=majority"
+      - key: MONGO_DB
+        fromDatabase: false
+        value: "movie_recommendation"

@@ -1,0 +1,31 @@
+movieId,title,genre
+1,Inception,Sci-Fi|Thriller
+2,The Matrix,Sci-Fi|Action
+3,The Godfather,Crime|Drama
+4,Interstellar,Sci-Fi|Drama
+5,The Dark Knight,Action|Drama
+6,Forrest Gump,Drama|Romance
+7,Pulp Fiction,Crime|Drama
+8,Fight Club,Drama|Thriller
+9,The Shawshank Redemption,Drama|Crime
+10,The Lord of the Rings: The Fellowship of the Ring,Fantasy|Adventure
+11,The Lord of the Rings: The Two Towers,Fantasy|Adventure
+12,The Lord of the Rings: The Return of the King,Fantasy|Adventure
+13,The Avengers,Action|Sci-Fi
+14,The Social Network,Drama|Biography
+15,Parasite,Thriller|Drama
+16,Spirited Away,Animation|Fantasy
+17,Casablanca,Romance|Drama
+18,The Silence of the Lambs,Thriller|Crime
+19,Se7en,Crime|Thriller
+20,The Lion King,Animation|Drama
+21,Gladiator,Action|Drama
+22,Back to the Future,Adventure|Comedy
+23,The Prestige,Mystery|Drama
+24,Whiplash,Drama|Music
+25,Django Unchained,Western|Drama
+26,The Departed,Crime|Drama
+27,Toy Story,Animation|Family
+28,Finding Nemo,Animation|Adventure
+29,Blade Runner 2049,Sci-Fi|Drama
+30,Mad Max: Fury Road,Action|Adventure
